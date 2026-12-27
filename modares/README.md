@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | **`Modares.apk`** | تطبيق أندرويد للمدرس والطالب وولي الأمر (موقّع رسمياً بنفس المفتاح والباكدج `com.hamdyahmed.tutoring`) | [تحميل `Modares.apk`](https://github.com/almoseqar101-smartshop/almoseqar-downloads/releases/download/modares-latest/Modares.apk) |
 | **`Modares-Setup.exe`** | برنامج الكمبيوتر لويندوز الحديث (**Windows 10 / 11 — 64-bit**) | [تحميل `Modares-Setup.exe`](https://github.com/almoseqar101-smartshop/almoseqar-downloads/releases/download/modares-latest/Modares-Setup.exe) |
-| **`Modares-Setup-Win7.exe`** | برنامج الكمبيوتر المتوافق مع **Windows 7** (يعمل على 32-bit و 64-bit — Electron 22.3.27) | [تحميل `Modares-Setup-Win7.exe`](https://github.com/almoseqar101-smartshop/almoseqar-downloads/releases/download/modares-latest/Modares-Setup-Win7.exe) |
+| **`Modares-Setup-Win7.exe`** | برنامج الكمبيوتر المتوافق مع **Windows 7 و8** (يعمل على 32-bit و 64-bit — Electron 22.3.27) | [تحميل `Modares-Setup-Win7.exe`](https://github.com/almoseqar101-smartshop/almoseqar-downloads/releases/download/modares-latest/Modares-Setup-Win7.exe) |
 
 ## ملاحظات مهمة
 
