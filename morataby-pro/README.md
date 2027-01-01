@@ -6,7 +6,7 @@
 
 | رابط التحميل المباشر | مخصّص لمين؟ |
 | --- | --- |
-| [تحميل morataby-pro.apk](https://raw.githubusercontent.com/almoseqar101-smartshop/almoseqar-downloads/main/morataby-pro/morataby-pro.apk) | تطبيق أندرويد لحساب المرتب والحضور والإضافي |
+| [تحميل morataby-pro.apk](https://github.com/almoseqar101-smartshop/almoseqar-downloads/releases/download/morataby-pro-latest/morataby-pro.apk) | تطبيق أندرويد لحساب المرتب والحضور والإضافي |
 
 ## ملاحظات مهمة
 
