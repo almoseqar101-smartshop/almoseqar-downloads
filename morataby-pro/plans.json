@@ -1,0 +1,17 @@
+{
+  "plans": [
+    {
+      "id": "monthly",
+      "name": "شهرية",
+      "price": 10,
+      "durationLabel": "شهر واحد"
+    },
+    {
+      "id": "semiannual",
+      "name": "نصف سنوية",
+      "price": 50,
+      "durationLabel": "6 شهور",
+      "badge": "وفّر 10 جنيه"
+    }
+  ]
+}
